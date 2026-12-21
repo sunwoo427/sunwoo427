@@ -1,7 +1,6 @@
 ![Sunwoo · Web Developer](assets/sunwoo.svg)
 
-안녕하세요, **선우**입니다. React로 화면을 만들고 Java와 Spring Boot, Node.js로 서버를 개발합니다.<br>
-팀원이 과제를 검토하거나 기업이 거래처를 찾을 때, 필요한 정보와 다음 행동이 한눈에 보이는 화면을 고민합니다.
+안녕하세요, 웹 개발자 **선우**입니다. React로 프론트엔드를, Java와 Spring Boot, Node.js로 백엔드를 개발해 왔습니다.
 
 ## Projects
 
