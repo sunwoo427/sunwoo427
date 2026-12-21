@@ -1,7 +1,5 @@
 ![Sunwoo · Web Developer](assets/sunwoo.svg)
 
-안녕하세요, 웹 개발자 **선우**입니다. React로 프론트엔드를, Java와 Spring Boot, Node.js로 백엔드를 개발해 왔습니다.
-
 ## Projects
 
 | [![Teampl · 팀 프로젝트 협업](assets/teampl.svg)](https://github.com/sunwoo427/teampl-pro) | [![DealBridge · B2B 거래처 탐색](assets/dealbridge.svg)](https://github.com/sunwoo427/kh-dealbridge) |
